@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHBS - Perilaku Hidup Bersih dan Sehat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:linear-gradient(135deg,#dff7e2,#f4fbff);
+color:#333;
+scroll-behavior:smooth
+}
+
+header{
+background:linear-gradient(120deg,#2e8b57,#4caf50);
+color:white;
+padding:80px 20px;
+text-align:center;
+animation:fadeDown 1.2s
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px
+}
+
+nav{
+background:#1f6f46;
+padding:14px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s
+}
+
+nav a:hover{
+color:#a5f3c6;
+transform:scale(1.1)
+}
+
+section{
+padding:70px 20px;
+max-width:1100px;
+margin:auto
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:40px
+}
+
+.hero img{
+width:100%;
+animation:float 4s ease-in-out infinite
+}
+
+.card{
+background:white;
+padding:30px;
+margin:30px 0;
+border-radius:16px;
+box-shadow:0 12px 25px rgba(0,0,0,0.12);
+animation:fadeUp 1.2s
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px
+}
+
+.badge{
+background:white;
+padding:20px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.4s
+}
+
+.badge img{
+height:140px;
+object-fit:contain;
+margin-bottom:10px
+}
+
+.badge:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 14px 28px rgba(0,0,0,0.2)
+}
+
+.main-img{
+width:100%;
+border-radius:14px;
+margin-bottom:20px
+}
+
+h2{
+text-align:center;
+margin-bottom:25px
+}
+
+footer{
+background:#2e8b57;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px
+}
+
+.health-icon{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#2e8b57;
+color:white;
+font-size:26px;
+padding:16px 19px;
+border-radius:50%;
+box-shadow:0 6px 14px rgba(0,0,0,0.2);
+animation:float 3s infinite ease-in-out
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>PHBS</h1>
+<p>Perilaku Hidup Bersih dan Sehat</p>
+<p>Website Edukasi Kesehatan Masyarakat</p>
+</header>
+
+<nav>
+<a href="#pengertian">Pengertian</a>
+<a href="#tujuan">Tujuan</a>
+<a href="#indikator">Indikator</a>
+<a href="#manfaat">Manfaat</a>
+</nav>
+
+<section class="hero">
+<div>
+<h2>Hidup Bersih Dimulai Dari Diri Sendiri</h2>
+<p>PHBS membantu masyarakat mencegah penyakit dan menciptakan lingkungan yang sehat melalui kebiasaan sederhana setiap hari.</p>
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" alt="ilustrasi kesehatan">
+</section>
+
+<section id="pengertian">
+<div class="card">
+<h2>Pengertian PHBS</h2>
+<img class="main-img" src="https://cdn-icons-png.flaticon.com/512/2913/2913465.png">
+<p>PHBS (Perilaku Hidup Bersih dan Sehat) adalah sekumpulan perilaku yang dilakukan atas kesadaran sehingga seseorang atau masyarakat mampu menjaga kesehatan dirinya dan lingkungan sekitarnya.</p>
+</div>
+</section>
+
+<section id="tujuan">
+<div class="card">
+<h2>Tujuan PHBS</h2>
+<img class="main-img" src="https://cdn-icons-png.flaticon.com/512/2785/2785544.png">
+<ul>
+<li>Meningkatkan kesadaran masyarakat untuk hidup bersih dan sehat</li>
+<li>Mencegah penyakit menular dan tidak menular</li>
+<li>Meningkatkan kualitas kesehatan masyarakat</li>
+<li>Menciptakan lingkungan yang sehat</li>
+</ul>
+</div>
+</section>
+
+<section id="indikator">
+<h2>Indikator PHBS</h2>
+
+<div class="grid">
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/2913/2913590.png">
+<p>Cuci tangan pakai sabun</p>
+</div>
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/728/728093.png">
+<p>Menggunakan air bersih</p>
+</div>
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+<p>Makan makanan bergizi</p>
+</div>
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/2936/2936886.png">
+<p>Olahraga teratur</p>
+</div>
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png">
+<p>Membuang sampah pada tempatnya</p>
+</div>
+
+<div class="badge">
+<img src="https://cdn-icons-png.flaticon.com/512/619/619153.png">
+<p>Lingkungan rumah sehat</p>
+</div>
+
+</div>
+</section>
+
+<section id="manfaat">
+<div class="card">
+<h2>Manfaat PHBS</h2>
+<img class="main-img" src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png">
+<p>Dengan menerapkan PHBS, masyarakat dapat menurunkan risiko penyakit seperti diare, ISPA, demam berdarah, dan berbagai penyakit lainnya. PHBS juga membantu meningkatkan kualitas hidup serta menciptakan lingkungan yang bersih dan sehat.</p>
+</div>
+</section>
+
+<footer>
+<p><b>Penulis:</b> Kelompok 2A</p>
+<p>Website Edukasi PHBS | Kesehatan Lingkungan</p>
+</footer>
+
+<div class="health-icon">❤</div>
+
+</body>
+</html>
+
